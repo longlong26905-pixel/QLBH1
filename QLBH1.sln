@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QLBH1", "QLBH1\QLBH1.csproj", "{8E931506-831C-48A3-9643-798B8EB64FCF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8E931506-831C-48A3-9643-798B8EB64FCF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8E931506-831C-48A3-9643-798B8EB64FCF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8E931506-831C-48A3-9643-798B8EB64FCF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8E931506-831C-48A3-9643-798B8EB64FCF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CFDA9C96-5A2E-41EE-BE4D-5A34033927C7}
+	EndGlobalSection
+EndGlobal
